@@ -1839,7 +1839,7 @@
       IF (Hout(idAtrc,ng)) THEN
         scale=1.0_r8
         gtype=gfactor*r2dvar
-        status=nf_fwrite2d(ng, model, HIS(ng)%ncid,                      &
+        status=nf_fwrite2d(ng, model, HIS(ng)%ncid, idAtrc,             &
      &                     HIS(ng)%Vid(idAtrc),                         &
      &                     HIS(ng)%Rindex, gtype,                       &
      &                     LBi, UBi, LBj, UBj, scale,                   &
