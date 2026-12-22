@@ -1273,7 +1273,7 @@
       IF (Aout(idAtrc,ng)) THEN
         scale=1.0_r8
         gtype=gfactor*r2dvar
-        status=nf_fwrite2d(ng, model, AVG(ng)%ncid,                      &
+        status=nf_fwrite2d(ng, model, AVG(ng)%ncid, idAtrc              &
      &                     AVG(ng)%Vid(idAtrc),                         &
      &                     AVG(ng)%Rindex, gtype,                       &
      &                     LBi, UBi, LBj, UBj, scale,                   &

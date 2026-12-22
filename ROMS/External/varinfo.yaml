@@ -40,7 +40,7 @@
 #     field = field (source_units) * scale + add_offset
 #
 
-git_repository: $URL: https://github.com/myroms/roms/External/varinfo.yaml $
+#git_repository: $URL: https://github.com/myroms/roms/External/varinfo.yaml $
 
 convention:     CF 1.10
 
@@ -1109,7 +1109,7 @@ metadata:
     field:          max wind-current bottom wave x-stress            # Output: [N/m2]
     time:           ocean_time
     index_code:     idUbcs
-    type:           r2dvar
+    type:           u2dvar
     add_offset:     0.0d0
     scale:          1.0d0
 
@@ -1120,7 +1120,7 @@ metadata:
     field:          max wind-current bottom wave y-stress            # Output: [N/m2]
     time:           ocean_time
     index_code:     idVbcs
-    type:           r2dvar
+    type:           v2dvar
     add_offset:     0.0d0
     scale:          1.0d0
 
